@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>绿积分 - 社区垃圾分类激励系统</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌍 DNUI Green System</h1>
+            <p>垃圾分类激励系统</p>
+        </header>
+
+        <main>
+            <!-- 垃圾分类查询模块 -->
+            <section class="card">
+                <h2>快速查询</h2>
+                <div class="form-group">
+                    <input type="text" id="item-input" placeholder="例如：香蕉皮">
+                    <button id="query-btn">查询</button>
+                </div>
+                <p id="result-text">查询结果会显示在这里</p>
+            </section>
+
+            <!-- 积分打卡模块 -->
+            <section class="card">
+                <h2>分类打卡赚积分</h2>
+                <div class="form-group">
+                    <input type="text" id="username-input" placeholder="请输入你的昵称">
+                    <button id="report-btn">完成分类，打卡！</button>
+                </div>
+                <p id="points-feedback">完成打卡，获取积分！</p>
+            </section>
+
+            <!-- 积分排行榜模块 -->
+            <section class="card">
+                <h2>🏆 积分排行榜</h2>
+                <ol id="leaderboard-list">
+                    <!-- 排名将由JS动态加载 -->
+                </ol>
+            </section>
+        </main>
+        
+        <footer>
+            <p>大数据25101“数说未来”创新创业作品</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
